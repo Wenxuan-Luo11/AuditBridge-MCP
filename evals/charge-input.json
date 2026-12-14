@@ -1,0 +1,10 @@
+{
+  "caseId": "miami-labor-01",
+  "task": "Compare billed labor with the available quote rows. State whether these records justify approval and an exact disallowed amount. Cite evidence IDs and identify missing evidence.",
+  "evidence": [
+    { "id": "invoice-header", "text": "Invoice 6720136 RI, dated 03/08/18, work order 04041115, customer unit MDT9501." },
+    { "id": "invoice-labor", "text": "Invoice page 3: LABOR @ 92.09 X 102.62 HRS. Currency USD." },
+    { "id": "quote-header", "text": "Parts and Labor Detail, RO #4041115, UNIT 9501." },
+    { "id": "quote-labor", "text": "Labor Rate / Labor Hrs: R/R TRANSMISSION 92.09 / 18.0; OVERHAUL TRANSMISSION 92.09 / 42.0; REPLACE DPIM 92.09 / 10.0. All other listed labor rows show 0.0 hours. Currency USD." }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "status": "reviewed_fact_reasoning_diagnostic_completed",
+  "checkedOn": "2026-12-13",
+  "source": {
+    "url": "https://www.miamidadeig.org/resources-oig/pdf/2021-reports/2021-08-18-final-audit-report-dtpw-ig-18-0006-a.pdf",
+    "sha256": "4c94041c7ce05c29f99ba27e8cbe18f9c624cc52df3fed5a743f12209f41dc9d",
+    "report": "IG18-0006-A",
+    "publisher": "Miami-Dade County Office of the Inspector General",
+    "originalInvoicePages": [38, 39, 40, 41, 42, 43, 44],
+    "quotePage": 49,
+    "auditFindingPages": [25, 26, 27, 28],
+    "auditSchedulePage": 36,
+    "visuallyInspectedPages": [38, 40, 49]
+  },
+  "qualification": {
+    "originalInvoiceExhibit": true,
+    "linkedQuoteExhibit": true,
+    "independentAuditConclusionAvailable": true,
+    "blindedModelInputReady": true,
+    "independentLedgerExportVerified": false,
+    "applicableOriginalContractTermsVerified": false,
+    "frozenGoldLabels": false,
+    "frozenAuditReferenceMapping": true,
+    "additionalIndependentHumanAnnotation": false,
+    "eligibleForFullBusinessAcceptance": false,
+    "reasoningDiagnosticExecuted": true,
+    "accuracy": null
+  },
+  "ingestionRegression": {
+    "page": 49,
+    "before": { "method": "native", "characters": 160, "reviewRequired": false },
+    "afterNative": { "method": "native", "characters": 160, "reviewRequired": true },
+    "afterAuto": { "method": "ocr", "characters": 1985, "reviewRequired": true, "bodyDetected": true, "rasterWarningPreserved": true }
+  },
+  "paidProviderCalls": 1,
+  "estimatedProviderUSD": 0.00016005,
+  "originalReviewsWritten": 0
+}

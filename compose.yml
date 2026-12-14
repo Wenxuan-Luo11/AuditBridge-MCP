@@ -1,0 +1,51 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_DB: auditbridge
+      POSTGRES_USER: auditbridge
+      POSTGRES_PASSWORD: local-demo-db
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U auditbridge -d auditbridge"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  tools:
+    image: auditbridge:local
+    pull_policy: never
+    command: ["npm", "run", "mcp"]
+    environment:
+      DATABASE_URL: postgres://auditbridge:local-demo-db@db/auditbridge
+      INTERNAL_KEY: ${INTERNAL_KEY:-local-demo-tools}
+      MCP_HOST: 0.0.0.0
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/mcp').then(r=>process.exit(r.status===401?0:1)).catch(()=>process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    image: auditbridge:local
+    environment:
+      HOST: 0.0.0.0
+      DATABASE_URL: postgres://auditbridge:local-demo-db@db/auditbridge
+      MCP_URL: http://tools:3001/mcp
+      INTERNAL_KEY: ${INTERNAL_KEY:-local-demo-tools}
+      REVIEWER_KEY: ${REVIEWER_KEY:-local-demo-reviewer}
+      ENABLE_LIVE_MODEL: ${ENABLE_LIVE_MODEL:-false}
+      MODEL_ENDPOINT: ${MODEL_ENDPOINT:-}
+      MODEL_NAME: ${MODEL_NAME:-}
+      MODEL_API_KEY: ${MODEL_API_KEY:-}
+    ports: ["127.0.0.1:3100:3000"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    depends_on:
+      tools: {condition: service_healthy}
+volumes:
+  database:

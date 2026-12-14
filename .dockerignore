@@ -1,0 +1,25 @@
+node_modules
+dist
+.git
+.env
+*.env
+test-results
+demo-video
+demo-workspace.png
+*-results.json
+.cache
+evidence-*.png
+real-demo-result.json
+real-workflow-result.json
+real-invoice-reconciliation-result.json
+evidence-index-result.json
+
+# Local captures and generated root reports; frozen diagnostic artifacts are source inputs.
+/demo-video/
+/*.png
+/*-result.json
+/*-results.json
+/*-summary.json
+/*-manifest.json
+!charge-diagnostic-result.json
+!charge-diagnostic-manifest.json

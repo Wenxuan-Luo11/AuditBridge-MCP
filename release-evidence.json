@@ -1,0 +1,35 @@
+{
+  "recordedOn": "2026-12-15",
+  "publicationStatus": "authorized_pending_publish",
+  "projectCodeLicense": "not_granted",
+  "runtimeImage": "sha256:83fc785f51d7f337ac2c19f1ed6c412bddf6230dffebf984332af2c9639ae850",
+  "runtimeChecks": {
+    "productionBuild": true,
+    "unitTests": 58,
+    "browserJourneys": 20,
+    "desktopMobileInspected": true,
+    "originalInvoiceReviews": 0
+  },
+  "sourceChecks": {
+    "status": "passed",
+    "productionBuildAndTypecheck": "passed",
+    "unitTests": 58,
+    "unitTestFiles": 16,
+    "browserJourneys": 20,
+    "desktopMobileInspected": true,
+    "originalWorkpaperPrintedPagesInspected": 7,
+    "configuredCredentialsIgnored": true,
+    "frozenChargeArtifactsRetained": true,
+    "paidProviderCalls": 0,
+    "githubPublished": false
+  },
+  "scope": "Whole-app redesign independently reviewed against the pre-redesign exact source ZIP; full local release gates passed on 2026-12-15. Source-only publication authorized; actual cloud CI pending.",
+  "businessValidation": "deferred_not_passed",
+  "cloudCI": "not_run",
+  "independentCodeReview": {
+    "result": "PASS",
+    "baseline": "auditbridge-review-20261214-192345.zip",
+    "coreLogicUnchanged": true,
+    "existingAssertionsUnchanged": true
+  }
+}

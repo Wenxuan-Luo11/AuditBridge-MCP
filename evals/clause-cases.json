@@ -1,0 +1,8 @@
+[
+  {"id":"C01","text":"Expedited freight requires purchasing manager approval before shipment.","expected":"pre_shipment_approval","split":"development"},
+  {"id":"C02","text":"A purchasing lead must authorize rush carriage prior to dispatch.","expected":"pre_shipment_approval","split":"development"},
+  {"id":"C03","text":"Expedited freight may be billed when supported by a written request.","expected":"written_request","split":"development"},
+  {"id":"C04","text":"Rush delivery is offered when stock is available.","expected":"unknown","split":"development"},
+  {"id":"C05","text":"Charges for accelerated delivery are permitted only upon the buyer's request in writing.","expected":"written_request","split":"development"},
+  {"id":"C06","text":"Urgent carriage is billable without approval.","expected":"unknown","split":"development"}
+]

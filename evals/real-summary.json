@@ -1,0 +1,156 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "samples": 12,
+  "accuracy": 0.75,
+  "majorityBaselineAccuracy": 0.3333333333333333,
+  "macroF1": 0.746031746031746,
+  "classScores": [
+    {
+      "label": "Entailment",
+      "support": 4,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    {
+      "label": "Contradiction",
+      "support": 4,
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.6666666666666665
+    },
+    {
+      "label": "NotMentioned",
+      "support": 4,
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285715
+    }
+  ],
+  "confusion": {
+    "Entailment": {
+      "Entailment": 4,
+      "Contradiction": 0,
+      "NotMentioned": 0,
+      "Error": 0
+    },
+    "Contradiction": {
+      "Entailment": 0,
+      "Contradiction": 3,
+      "NotMentioned": 1,
+      "Error": 0
+    },
+    "NotMentioned": {
+      "Entailment": 0,
+      "Contradiction": 2,
+      "NotMentioned": 2,
+      "Error": 0
+    }
+  },
+  "meanLatencyMs": 1285.6666666666667,
+  "descriptiveP95LatencyMs": 2394,
+  "evidenceEligibleCases": 8,
+  "evidenceMacroPrecision": 0.6398809523809524,
+  "evidenceMacroRecall": 0.7291666666666667,
+  "inputTokens": 28954,
+  "outputTokens": 208,
+  "estimatedUSD": 0.0044678999999999995,
+  "scope": "Small balanced external NDA sample, document-text classification. Latency is descriptive and is not a production SLO.",
+  "source": "https://stanfordnlp.github.io/contract-nli/",
+  "license": "CC BY 4.0",
+  "dataset": "ContractNLI official test sample",
+  "extraction": {
+    "documentId": 1,
+    "pages": 6,
+    "matchedHumanSpans": 11,
+    "totalHumanSpans": 19,
+    "ocrExactMatches": 18,
+    "ocrIncludingReviewCandidates": 19
+  },
+  "scannedInvoices": {
+    "generatedAt": "2026-12-12T17:55:55.282Z",
+    "sourcePage": "https://epro.sbcounty.gov/bso/external/bidDetail.sda?docId=FPD126-OFM-6161",
+    "invoiceSha256": "47d3d208e78d2d70826dd368af5a842fc55474e3bd8f7f316fe6557f0dfc06fd",
+    "spendSha256": "da2e524a52c7d3fd95394b4bf98bda48c568a302463880c3596969cadc9dfec4",
+    "eligibleForBusinessAcceptance": false,
+    "issues": [
+      "The ledger must originate independently of invoice extraction.",
+      "Aggregate spend cannot establish same-transaction linkage.",
+      "A reviewed same-transaction linkage is required."
+    ],
+    "disclosure": "Original redacted supplier invoices; transaction identifiers are obscured. The separate annual-spend attachment covers 2024, while these invoices are dated 2025/2026. No same-transaction ledger linkage or business accuracy is established.",
+    "visualCheck": {
+      "page": 2,
+      "originalRate": "18.5%",
+      "initialOcrRate": "185%",
+      "implication": "Page-average confidence missed a low-confidence rate. Word-level review now flags it; values are not silently corrected."
+    },
+    "pages": [
+      {
+        "page": 1,
+        "method": "ocr",
+        "reviewRequired": true,
+        "warnings": [
+          "7 OCR word(s) have low confidence. Inspect their source regions, including amounts and rates."
+        ],
+        "uncertainWordCount": 7
+      },
+      {
+        "page": 2,
+        "method": "ocr",
+        "reviewRequired": true,
+        "warnings": [
+          "6 OCR word(s) have low confidence. Inspect their source regions, including amounts and rates."
+        ],
+        "uncertainWordCount": 6
+      },
+      {
+        "page": 3,
+        "method": "ocr",
+        "reviewRequired": true,
+        "warnings": [
+          "6 OCR word(s) have low confidence. Inspect their source regions, including amounts and rates."
+        ],
+        "uncertainWordCount": 6
+      }
+    ]
+  },
+  "payments": {
+    "source": "https://www.cambridge.gov.uk/invoice-payments-over-500",
+    "originalCSVRows": 9076,
+    "originalPDFPages": 122,
+    "parsedPDFRows": 7437,
+    "matchedRows": 7437,
+    "unmatchedSQLRows": 1639,
+    "periodCoverage": {
+      "csv": {
+        "1": 854,
+        "2": 707,
+        "3": 704,
+        "4": 648,
+        "5": 651,
+        "6": 774,
+        "7": 854,
+        "8": 666,
+        "9": 671,
+        "10": 639,
+        "11": 692,
+        "12": 1216
+      },
+      "pdf": {
+        "1": 854,
+        "2": 707,
+        "3": 704,
+        "4": 648,
+        "5": 651,
+        "6": 774,
+        "7": 854,
+        "8": 666,
+        "10": 639,
+        "11": 692,
+        "12": 248
+      }
+    },
+    "scope": "Real PDF-to-SQL record consistency. These are payment reports, not original supplier invoices, purchase orders, or goods receipts."
+  }
+}

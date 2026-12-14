@@ -1,0 +1,82 @@
+{
+  "source": "https://stanfordnlp.github.io/contract-nli/resources/contract-nli.zip",
+  "license": "CC BY 4.0",
+  "citation": "Koreeda and Manning (2021), ContractNLI, Findings of EMNLP",
+  "sourceSha256": "460267b56052a2dc5aead98eb35eadef9e6734d5723d37b4a9790e410f812387",
+  "selection": "Official test split, ascending document and hypothesis IDs, one question per document, four per class, full text <=24000 characters.",
+  "scope": "Real NDA entailment and evidence localization. Transaction reconciliation is evaluated separately.",
+  "cases": [
+    {
+      "documentId": 1,
+      "hypothesisId": "nda-1",
+      "documentSha256": "944f3cc63d215fdeb4182cbeb0d4b6ed3f3a5dcc51fe0680c879e709cabc0502",
+      "sourceUrl": "https://www.jea.com/About/Procurement/Formal_Procurement_Opportunities/064-19_Non_Disclosure_Agreement_2019.aspx"
+    },
+    {
+      "documentId": 2,
+      "hypothesisId": "nda-1",
+      "documentSha256": "2fde4ae3dcf8c49f2c0a819ddc2d4ed33c96141fc25a0cc2d34afe5576558f79",
+      "sourceUrl": "http://suppliers.otctools.com/wp-content/uploads/2017/07/01_Bosch-Automotive-Service-Solutions-Mutual-Non-Disclosure-Agreement-7-12-17.pdf"
+    },
+    {
+      "documentId": 4,
+      "hypothesisId": "nda-1",
+      "documentSha256": "1026b46dfa88cc6bae120a9ff6aef060b71dee153e43de76dc78a0fad7489773",
+      "sourceUrl": "https://frodsham.gov.uk/wp-content/uploads/2019/05/118.3-Non-disclosure-agreement.pdf"
+    },
+    {
+      "documentId": 5,
+      "hypothesisId": "nda-1",
+      "documentSha256": "4a7b721fbe26c187b45a136f743905fc88cd090e88ecad8f2e692d5ac1cd0ec1",
+      "sourceUrl": "https://www2.deloitte.com/content/dam/Deloitte/be/Documents/realestate/Sale_of_the_Munt/12032018_NDA_The%20Munt_EN.pdf"
+    },
+    {
+      "documentId": 6,
+      "hypothesisId": "nda-1",
+      "documentSha256": "0eac5a3256e6136d82f4aff536ace7d698088349f4651af79ba406efd1c5044e",
+      "sourceUrl": "http://legacycontent.halifax.ca/council/agendasc/documents/130806ca141.PDF"
+    },
+    {
+      "documentId": 8,
+      "hypothesisId": "nda-1",
+      "documentSha256": "b7be9d327f4970636b1850818bc3573451e216d85b01ad2c6db55c493ca6015b",
+      "sourceUrl": "https://www.hciwellington.gov.in/docs/1588052992CCTV%20Non%20Disclosure%20Agreement.pdf"
+    },
+    {
+      "documentId": 11,
+      "hypothesisId": "nda-10",
+      "documentSha256": "d0d3b865b0b6b7f468f28d956a412d74eab54fec604853c793b44971ffdd8150",
+      "sourceUrl": "http://www.vidar.com/film/images/stories/PDFs/oem_resellers/18268-001%20Rev%20B%20Form%20Version%20in%20PDF.pdf"
+    },
+    {
+      "documentId": 18,
+      "hypothesisId": "nda-1",
+      "documentSha256": "dcee155e28657d374afc5763d374c835a52888a51fca54f958b16197174b9d20",
+      "sourceUrl": "https://www.business-partnership.com/uploads/business/pdf/41629_1.pdf"
+    },
+    {
+      "documentId": 21,
+      "hypothesisId": "nda-10",
+      "documentSha256": "51bc00059fc8a1982718dde0fca6cbc0bcf65db899041a1b22c940d776ed79fd",
+      "sourceUrl": "https://www.nskeurope.com/content/dam/nskcmsr/downloads/literature_corporate/5-NSK-Confidentiality-Agreement-for-Suppliers.pdf"
+    },
+    {
+      "documentId": 22,
+      "hypothesisId": "nda-1",
+      "documentSha256": "ad749bef1bb138570305e1a64b871d55b2591e6d786043cd84bc0f641164ab98",
+      "sourceUrl": "https://www.regjeringen.no/link/54c808c1b20e4490b1300ad2ce3b9649.aspx?id=2139003"
+    },
+    {
+      "documentId": 23,
+      "hypothesisId": "nda-10",
+      "documentSha256": "0dc2a036d1bd828777ff73932c99b3558746638b9d01e0c2d4515bfc603567b2",
+      "sourceUrl": "https://global-uploads.webflow.com/585a74cc2b4c3e003c9575b3/59b1148ff6952b0001bdbedc_20170907_non%20disclosure%20agreement_expert.pdf"
+    },
+    {
+      "documentId": 24,
+      "hypothesisId": "nda-10",
+      "documentSha256": "b01f5ee0303e47ec13dfa1bb20e74ff1b8c192402988dde0e3a9e80745d08c8c",
+      "sourceUrl": "https://uploads-ssl.webflow.com/5bf7d4116ffe19589ea8d17e/5bfbcabf0627e70bdcfc5b32_nda-ready4s.pdf"
+    }
+  ]
+}

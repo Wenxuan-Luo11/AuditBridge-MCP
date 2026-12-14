@@ -1,0 +1,22 @@
+{
+  "caseId": "miami-labor-01",
+  "sourceUrl": "https://www.miamidadeig.org/resources-oig/pdf/2021-reports/2021-08-18-final-audit-report-dtpw-ig-18-0006-a.pdf",
+  "sourceSha256": "4c94041c7ce05c29f99ba27e8cbe18f9c624cc52df3fed5a743f12209f41dc9d",
+  "transcription": "Agent-transcribed source facts, visually checked against original exhibit pages; not an original ledger or automatic extraction accuracy benchmark.",
+  "evidencePages": { "invoice-header": 38, "invoice-labor": 40, "quote-header": 49, "quote-labor": 49 },
+  "linkage": "Published exhibits identify the same repair through work order 04041115/4041115 and unit MDT9501/9501. Leading-zero and MDT-prefix normalization are explicit. This is invoice-to-quote linkage, not independently verified payment allocation.",
+  "independentConclusionPages": [25, 28],
+  "labelBasis": "OIG Finding 4 identifies conflicting labor support and inability to determine correct charges. The categorical mapping below is an agent-authored projection of that published independent finding; no additional human annotator is claimed.",
+  "expected": {
+    "comparison": "conflicting",
+    "recommendedAction": "request_evidence",
+    "exactDisallowedAmountCents": null,
+    "requiredCitations": ["invoice-labor", "quote-labor"]
+  },
+  "limitations": [
+    "One selected public case; training overlap unknown; no population accuracy estimate.",
+    "Model receives reviewed transcriptions only, not PDF images, publisher identity or audit conclusions.",
+    "Applicable executed contract, amendments, repair authorization and independent transaction ledger are not established.",
+    "Arithmetic difference is not an adjudicated overcharge or recoverable amount."
+  ]
+}

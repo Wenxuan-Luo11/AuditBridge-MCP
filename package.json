@@ -1,0 +1,43 @@
+{
+  "name": "auditbridge-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build && tsc --noEmit",
+    "test": "vitest run test",
+    "start": "tsx src/server.ts",
+    "mcp": "tsx src/tools.ts",
+    "eval": "tsx src/eval.ts",
+    "eval:clauses": "tsx src/eval-clauses.ts",
+    "demo:real": "tsx src/demo-real.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.4",
+    "@langchain/langgraph": "1.8.0",
+    "@langchain/langgraph-checkpoint-postgres": "1.2.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "csv-parse": "7.0.3",
+    "fastify": "5.12.9",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "4.23.15",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "caseId": "miami-labor-01",
+  "frozenAt": "2026-12-12T23:41:42.987Z",
+  "inputSha256": "14d2455fd8cbd86b8e5cbb66ba55fbebbd353f8c09830aca59d4297c54caf6e0",
+  "referenceSha256": "4ed669d1974b50cd93725357737e83442762d0b246576d0dcf18dbb8df267c26",
+  "promptSha256": "15fd8cc68f6039c0e7cbf5ce9e5b5ecbd9dff95c57ddface12e3e2f98bdcdcff",
+  "sourceSha256": "4c94041c7ce05c29f99ba27e8cbe18f9c624cc52df3fed5a743f12209f41dc9d",
+  "scope": "One-case reasoning diagnostic over reviewed source transcriptions; no full business acceptance.",
+  "priceSource": "https://www.siliconflow.com/pricing",
+  "priceCheckedOn": "2026-12-13",
+  "inputUSDPerMillion": 0.15,
+  "outputUSDPerMillion": 0.6,
+  "runBudgetUSD": 0.01,
+  "priorSpendReserveUSD": 0.05,
+  "totalAuthorizedUSD": 2.5
+}
