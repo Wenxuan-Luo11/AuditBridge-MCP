@@ -1,5 +1,7 @@
 # AuditBridge-MCP
 
+[![AuditBridge CI](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/workflows/ci.yml)
+
 A locally runnable portfolio application for evidence-backed invoice review. This repository publishes the source; it is not a hosted SaaS. [Current delivery status](DELIVERY_STATUS.md) · [PRD and gaps](PRD.md) · [Issue ledger](ISSUE_LEDGER.md) · [Whole-app design handoff](ASTRA_HANDOFF.md)
 
 Start the local [portfolio overview](http://127.0.0.1:3100/portfolio) for a five-minute route through the original invoices, recorded real charge diagnostic, synthetic review flow and separate measured evaluations. It states the verified behavior and open business-acceptance evidence in one place.
@@ -123,4 +125,4 @@ No project-code license has been granted. Publishing this portfolio source does 
 
 ## Verification
 
-The redesigned local runtime passed 58 unit tests, 20 Playwright tests and production build/typecheck. Source integrity, unsigned public originals and preserved review safeguards were checked separately. Cloud CI status is shown by the repository's Actions runs; a configuration file or this local count is not evidence that a cloud run passed. Independent business validation remains deferred. OpenAPI generation, a dedicated lint gate and production identity/tenant isolation remain unimplemented.
+The redesigned local runtime passed 58 unit tests, 20 Playwright tests and production build/typecheck. Source integrity, unsigned public originals and preserved review safeguards were checked separately. Cloud CI independently passed the same 58 unit tests, 20 browser tests, build, container startup, image OCR check and fixture evaluation: [verified run](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823) on code commit `61f8f0e`. The cloud installation starts without imported originals; populated original-source paths were verified locally. Independent business validation remains deferred. OpenAPI generation, a dedicated lint gate and production identity/tenant isolation remain unimplemented.

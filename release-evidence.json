@@ -1,6 +1,6 @@
 {
   "recordedOn": "2026-12-15",
-  "publicationStatus": "authorized_pending_publish",
+  "publicationStatus": "published_public_source",
   "projectCodeLicense": "not_granted",
   "runtimeImage": "sha256:83fc785f51d7f337ac2c19f1ed6c412bddf6230dffebf984332af2c9639ae850",
   "runtimeChecks": {
@@ -21,15 +21,33 @@
     "configuredCredentialsIgnored": true,
     "frozenChargeArtifactsRetained": true,
     "paidProviderCalls": 0,
-    "githubPublished": false
+    "githubPublished": true
   },
-  "scope": "Whole-app redesign independently reviewed against the pre-redesign exact source ZIP; full local release gates passed on 2026-12-15. Source-only publication authorized; actual cloud CI pending.",
+  "scope": "Accepted whole-app redesign and published source with actual successful cloud CI. Subsequent documentation-only release records preserve the tested code. No hosted app or project-code license grant.",
   "businessValidation": "deferred_not_passed",
-  "cloudCI": "not_run",
+  "cloudCI": {
+    "status": "success",
+    "runId": 49419038823,
+    "url": "https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823",
+    "testedCodeCommit": "61f8f0ee4c5766d9ac3801b8a8598c10941aadd5",
+    "unitTests": 58,
+    "browserTests": 20,
+    "freshContainerStartup": true,
+    "ocrSmoke": true,
+    "evaluationArtifactId": 16822896261,
+    "evaluationArtifactDigest": "sha256:675385093e6d57bdda43bfd306e99dfe737c34a0695d5298d0954e12cfc937a4",
+    "originalSourceData": "not imported; no-import branches verified"
+  },
   "independentCodeReview": {
     "result": "PASS",
     "baseline": "auditbridge-review-20261214-192345.zip",
     "coreLogicUnchanged": true,
     "existingAssertionsUnchanged": true
+  },
+  "repository": {
+    "url": "https://github.com/Wenxuan-Luo11/AuditBridge-MCP",
+    "visibility": "public",
+    "anonymousAccessVerified": true,
+    "initialCodeCommit": "61f8f0ee4c5766d9ac3801b8a8598c10941aadd5"
   }
 }

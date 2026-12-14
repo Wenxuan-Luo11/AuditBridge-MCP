@@ -36,11 +36,11 @@ OpenAPI generation and a dedicated lint gate are unimplemented proposals. Shared
 
 Independent human business validation is deferred at the owner's request. Applicable contract/fee authorization and independent exception labels remain evidence gaps; the owner is not asked to find someone before design work continues.
 
-## Next / held
+## Publication
 
 Whole-app redesign completed locally.
 
-The owner authorized GitHub publication on 2026-12-15 after acceptance. Publishing to Wenxuan-Luo11/AuditBridge-MCP is now in progress. This supersedes the earlier publication hold, while public app hosting remains outside scope. No project-code license has been selected or granted. Actual publication/CI evidence will be recorded after the remote operation; do not infer success from intent.
+The owner authorized GitHub source publication on 2026-12-15 after acceptance. The public repository is [https://github.com/Wenxuan-Luo11/AuditBridge-MCP](https://github.com/Wenxuan-Luo11/AuditBridge-MCP); unauthenticated repository/README access was verified. [Cloud CI](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823) passed on code commit `61f8f0ee4c5766d9ac3801b8a8598c10941aadd5`: 58 units, 20 browser tests, production build, fresh container startup, OCR and fixture evaluation. Original-source populated paths were verified locally; cloud CI uses clean no-import branches. Later documentation-only records do not change the tested application code. Public app hosting remains outside scope. No project-code license has been granted.
 
 ## Preserve
 

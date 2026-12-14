@@ -25,3 +25,8 @@ Verify the extracted package can install/build and that a fresh empty-source app
 5. Public hosting is a separate architecture/credential decision. Local shared demo keys and loopback binding do not constitute production authentication.
 
 Independent business validation remains deferred and must be disclosed. It is not a reason to block the current private design handoff or to fabricate business-accuracy claims.
+
+
+## Executed initial publication
+
+The owner-authorized public source is now at https://github.com/Wenxuan-Luo11/AuditBridge-MCP. Exactly 122 allowlisted source/assets files were staged with matching reviewed hashes; credentials, database content, original PDFs and caches were excluded. Unauthenticated source access was verified. Cloud run https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823 passed on code commit 61f8f0ee4c5766d9ac3801b8a8598c10941aadd5, with a retained evaluation artifact. No open-source project license was assigned and no app hosting was performed. Earlier future-publication checklist items describe subsequent releases, not a remaining hold on this completed source publication.

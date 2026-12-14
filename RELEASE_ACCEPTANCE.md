@@ -21,3 +21,8 @@ The Astra report is supporting evidence, not the sole acceptance basis. Reproduc
 ## Publication and limits
 
 The owner authorized GitHub source publication after this acceptance. Actual remote commit, public accessibility and CI run URLs must be recorded after execution. Local checks do not imply cloud success. Public app hosting is not included. Applicable fee entitlement, independent business labels and reviewer-time benefit remain unverified; OpenAPI, lint and production identity/tenant isolation remain unimplemented.
+
+
+## Remote evidence
+
+Public source: https://github.com/Wenxuan-Luo11/AuditBridge-MCP. Anonymous repository and README requests succeeded. Initial reviewed code commit: 61f8f0ee4c5766d9ac3801b8a8598c10941aadd5. Actual cloud run: https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823 — success. Cloud logs confirm 58/58 units, 20/20 browser tests, production build, Docker startup and OCR smoke. Artifact `auditbridge-evaluation` was uploaded with digest sha256:675385093e6d57bdda43bfd306e99dfe737c34a0695d5298d0954e12cfc937a4. Cloud uses empty-source branches; actual populated-source verification remains the separate local evidence above. Subsequent documentation-only publication records preserve the tested application code.

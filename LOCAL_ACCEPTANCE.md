@@ -27,8 +27,8 @@ This evidence gap is documented, not waived. Additional generalized source hunti
 - Start the existing stack and use `npm run demo:real` for pinned MFDA originals; the verified cache supports `--offline`. Read `README.md` for prerequisites.
 - Recorded charge results are included locally; freezing a fresh reproduction uses no provider call by default. See `evals/MIAMI_AUDIT_INTAKE.md`.
 - Preserve the current database volume and original unsigned cases. Safety tests use isolated records. No original case was automatically approved.
-- The workspace remains uncommitted on `fix/raster-overlay-ingestion`; all original files are retained. No commit, push or public publication is implied.
-- Cloud CI and a public deployment require a separately selected destination and publication decision. The local CI-equivalent checks do not prove cloud execution or public access.
+- Original work and source caches were preserved. The reviewed source allowlist is now committed and published; current state is recorded in DELIVERY_STATUS.md.
+- [Actual cloud CI](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823) and unauthenticated source-repository access were verified after the owner authorized publication. A public app deployment remains separate and has not been performed.
 
 
 ## Current Camden extension and owner deferral — 2026-12-14

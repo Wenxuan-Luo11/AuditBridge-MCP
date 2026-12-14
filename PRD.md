@@ -1,6 +1,6 @@
 # AuditBridge product requirements
 
-Version 0.4 · current scope recorded 2026-12-14 · English portfolio application
+Version 0.5 · current scope recorded 2026-12-15 · English portfolio application
 
 This is the canonical requirements document. [Current delivery status](DELIVERY_STATUS.md) distinguishes implementation, verification and intentionally deferred work. Historical progress entries are dated evidence, not current release assertions.
 
@@ -14,7 +14,7 @@ The runtime is TypeScript/SQL, Fastify/Zod, React/Vite, official MCP SDK, LangGr
 - Viewer/reviewer separation currently uses local shared reviewer credentials and service authorization. Server-derived per-user identity, case-level access and tenant isolation are not implemented.
 - Broad, independently labeled retrieval and real invoice/contract entitlement quality are not established. Source-specific field matching and selected diagnostics must retain their narrower labels.
 - General uploads, combined/partial-payment approval and final-review reopening are outside the verified MVP. Camden offers read-only allocation comparison only.
-- GitHub Actions is configured but has not run in the cloud. No release tag, public repository publication, hosted SaaS or verified third-party clean-machine onboarding is claimed.
+- GitHub source publication and [actual cloud CI](https://github.com/Wenxuan-Luo11/AuditBridge-MCP/actions/runs/49419038823) are verified. No hosted SaaS, independent human onboarding study or business-quality acceptance is claimed. Release metadata records the precise published version.
 - A historical demo video exists locally; it does not represent every current page. Refresh after visual redesign.
 
 The detailed baseline below retains acceptance targets, including stronger production goals that remain unfulfilled. Read these with the gap list above; proposed controls must not be presented as implemented.
